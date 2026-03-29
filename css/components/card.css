@@ -1,0 +1,25 @@
+.card {
+	padding: 30px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+	border-radius: 20px;
+	margin: 25px 0px;
+	transition: transform 0.2s;
+}
+.card:hover {
+    transform: translateY(-5px);  
+}
+
+.card img {
+	width: 100px;
+	border-radius: 5px;
+	object-fit: cover;
+}
+
+.card h3 {
+	flex-grow: 1;
+	font-size: 28px;
+	text-align: center;
+}

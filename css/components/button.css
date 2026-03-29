@@ -1,0 +1,30 @@
+.btn {
+	border: 2px solid #264653;
+	padding: 8px 16px;
+	border-radius: 4px;
+	color: white;
+	display: inline-block;
+	background-color: #2A9D8F;
+	text-decoration: none;
+	font-family: Roboto, sans-serif;
+}
+
+
+.btn-back {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #2A9D8F;
+    color: #2A9D8F;
+    text-decoration: none;
+    font-family: Roboto, sans-serif;
+    transition: 0.2s;
+}
+
+.btn-back:hover {
+    background-color: #2A9D8F;
+    border-color: #2A9D8F;
+    color: white;
+}
